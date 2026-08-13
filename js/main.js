@@ -5,10 +5,14 @@
   var nav = document.getElementById("nav");
   if (toggle && nav) {
     toggle.addEventListener("click", function () {
-      nav.classList.toggle("open");
+      var open = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
     });
     nav.addEventListener("click", function (e) {
-      if (e.target.tagName === "A") nav.classList.remove("open");
+      if (e.target.tagName === "A") {
+        nav.classList.remove("open");
+        toggle.setAttribute("aria-expanded", "false");
+      }
     });
   }
 
@@ -61,8 +65,42 @@
     onScrollNav();
   }
 
-  var footerYear = document.querySelector("footer p");
-  if (footerYear) {
-    footerYear.textContent = footerYear.textContent.replace(/\d{4}/, String(new Date().getFullYear()));
+  var counters = Array.prototype.slice.call(document.querySelectorAll(".stat-num"));
+  if (counters.length && "IntersectionObserver" in window) {
+    var animateCount = function (el) {
+      var target = parseFloat(el.getAttribute("data-count")) || 0;
+      var decimals = parseInt(el.getAttribute("data-dec") || "0", 10);
+      var dur = 1100;
+      var start = null;
+      var step = function (ts) {
+        if (!start) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        var val = target * eased;
+        el.textContent = val.toFixed(decimals);
+        if (p < 1) requestAnimationFrame(step);
+        else el.textContent = target.toFixed(decimals);
+      };
+      requestAnimationFrame(step);
+    };
+    var cio = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            animateCount(entry.target);
+            cio.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.5 }
+    );
+    counters.forEach(function (el) { cio.observe(el); });
+  } else {
+    counters.forEach(function (el) { el.textContent = el.getAttribute("data-count"); });
+  }
+
+  var yearP = document.querySelector(".footer-bottom p");
+  if (yearP) {
+    yearP.textContent = yearP.textContent.replace(/\d{4}/, String(new Date().getFullYear()));
   }
 })();

@@ -7,9 +7,9 @@ Crear una pagina web moderna y rapida para Cafe La Estrella Demo (Cafe y restaur
 Clientes actuales y nuevos que buscan Cafe y restaurante en su zona.
 
 ## Secciones del sitio
-- Menu digital
+- Menú digital
 - Delivery y reservas
-- Horarios y ubicacion
+- Horarios y ubicación
 - Testimonios
 - Contacto
 
