@@ -3,140 +3,297 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cafe La Estrella Demo | Cafe y restaurante</title>
+<title>Cafe La Estrella Demo | Cafe y restaurante en </title>
 <meta name="description" content="Gastronomia que se saborea desde el primer clic - Cafe La Estrella Demo en . Consulte por WhatsApp: 0972118755.">
+<meta property="og:title" content="Cafe La Estrella Demo | Cafe y restaurante">
+<meta property="og:description" content="Gastronomia que se saborea desde el primer clic.  PY.">
+<meta property="og:type" content="website">
 <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body style="--accent: #e85d3f;">
 
-<header class="site-header">
+<div class="demo-ribbon">🚀 Esta es una <strong>demo</strong> creada al instante por <strong>ServiciosWeb Pro</strong></div>
+
+<header class="site-header" id="siteHeader">
   <div class="container header-inner">
     <a href="#inicio" class="brand">
-      <span class="brand-dot" style="background:#e85d3f;"></span>
-      Cafe La Estrella Demo
+      <span class="brand-logo">🍽️</span>
+      <span class="brand-name">Cafe La Estrella Demo</span>
     </a>
     <nav class="nav" id="nav">
-      <a href="#inicio">Inicio</a>
       <a href="#servicios">Servicios</a>
+      <a href="#galeria">Galeria</a>
       <a href="#nosotros">Nosotros</a>
-      <a href="#testimonios">Opiniones</a>
-      <a href="#contacto">Contacto</a>
+      <a href="#opiniones">Opiniones</a>
     </nav>
-    <a class="btn btn-wa btn-header" href="https://wa.me/0972118755?text=Hola%20Cafe%20La%20Estrella%20Demo%21%20Quiero%20consultar%20por%20sus%20servicios." target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn btn-wa btn-header" href="https://wa.me/0972118755?text=Hola%20Cafe%20La%20Estrella%20Demo%21%20Quiero%20consultar%20por%20sus%20servicios." target="_blank" rel="noopener">
+      <span class="wa-glyph"></span> WhatsApp
+    </a>
     <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
   </div>
 </header>
 
 <main>
-  <section class="hero" id="inicio" style="--accent:#e85d3f;">
-    <div class="container">
-      <span class="hero-badge">Cafe y restaurante</span>
-      <h1>Cafe La Estrella Demo</h1>
-      <p class="hero-pitch">Gastronomia que se saborea desde el primer clic.</p>
-      <div class="hero-stats">
-        <span>★ 4.7 132 opiniones</span>
-        <span>Respuesta rapida por WhatsApp</span>
-        <span>Atencion personalizada</span>
-      </div>
-      <div class="hero-actions">
-        <a class="btn btn-wa" href="https://wa.me/0972118755?text=Hola%20Cafe%20La%20Estrella%20Demo%21%20Quiero%20consultar%20por%20sus%20servicios." target="_blank" rel="noopener">Pedir por WhatsApp</a>
-        <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
+  <section class="hero" id="inicio">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="blob blob-1"></span>
+      <span class="blob blob-2"></span>
+      <span class="blob blob-3"></span>
+    </div>
+    <div class="container hero-inner">
+      <span class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        Cafe y restaurante
+      </span>
+      <div class="hero-main">
+        <div class="hero-copy">
+          <h1 class="reveal">Cafe La Estrella Demo</h1>
+          <p class="hero-pitch reveal">Gastronomia que se saborea desde el primer clic.</p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-wa btn-lg" href="https://wa.me/0972118755?text=Hola%20Cafe%20La%20Estrella%20Demo%21%20Quiero%20consultar%20por%20sus%20servicios." target="_blank" rel="noopener">
+              <span class="wa-glyph"></span> Reservar mesa
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#servicios">Ver servicios</a>
+          </div>
+          <div class="hero-trust reveal">
+            
+            <span class="chip chip-rating">
+              <span class="stars">★★★★★</span>
+              <strong>4.7</strong>
+              (132 opiniones)
+            </span>
+            
+            <span class="chip">⚡ Respuesta rapida</span>
+            <span class="chip">📍 Toda la zona</span>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="hero-card card-main">
+            <div class="card-main-icon">🍽️</div>
+            <p class="card-main-title">Cafe La Estrella Demo</p>
+            <p class="card-main-sub">Abierto y listo para atenderte</p>
+          </div>
+          
+          <div class="hero-card card-float card-f-1">
+            <div class="float-icon">📖</div>
+            <div>
+              <p class="float-title">Menu digital</p>
+              <p class="float-desc">Carta y promociones actualizables en un toque.</p>
+            </div>
+          </div>
+          
+          <div class="hero-card card-float card-f-2">
+            <div class="float-icon">🛵</div>
+            <div>
+              <p class="float-title">Delivery y reservas</p>
+              <p class="float-desc">Pedidos por WhatsApp sin llamadas.</p>
+            </div>
+          </div>
+          
+          <div class="hero-card card-float card-f-3">
+            <div class="float-icon">📍</div>
+            <div>
+              <p class="float-title">Horarios y ubicacion</p>
+              <p class="float-desc">Informacion siempre a mano para el cliente.</p>
+            </div>
+          </div>
+          
+        </div>
       </div>
     </div>
   </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Menu digital</span><span class="sep">✦</span>
+      <span>Pedidos por WhatsApp</span><span class="sep">✦</span>
+      <span>Disponible 24/7</span><span class="sep">✦</span>
+      <span>Respuesta inmediata</span><span class="sep">✦</span>
+      <span>Web rapida y segura</span><span class="sep">✦</span>
+      <span>Menu digital</span><span class="sep">✦</span>
+      <span>Pedidos por WhatsApp</span><span class="sep">✦</span>
+      <span>Disponible 24/7</span><span class="sep">✦</span>
+      <span>Respuesta inmediata</span><span class="sep">✦</span>
+      <span>Web rapida y segura</span><span class="sep">✦</span>
+    </div>
+  </div>
 
   <section class="section" id="servicios">
     <div class="container">
-      <h2 class="section-title">Nuestros servicios</h2>
-      <p class="section-subtitle">Todo lo que Cafe La Estrella Demo ofrece, con la calidad que nos caracteriza.</p>
+      <div class="section-head reveal">
+        <span class="eyebrow">Servicios</span>
+        <h2 class="section-title">Todo lo que ofrecemos</h2>
+        <p class="section-subtitle">Calidad y atencion cercana en cada detalle.</p>
+      </div>
       <div class="cards">
         
-        <article class="card">
-          <div class="card-icon">📖</div>
+        <article class="card reveal">
+          <div class="card-icon-chip">📖</div>
           <h3>Menu digital</h3>
           <p>Carta y promociones actualizables en un toque.</p>
+          <a class="card-link" href="https://wa.me/0972118755?text=Hola%20Cafe%20La%20Estrella%20Demo%21%20Quiero%20consultar%20por%20sus%20servicios." target="_blank" rel="noopener">Consultar <span>→</span></a>
         </article>
         
-        <article class="card">
-          <div class="card-icon">🛵</div>
+        <article class="card reveal">
+          <div class="card-icon-chip">🛵</div>
           <h3>Delivery y reservas</h3>
           <p>Pedidos por WhatsApp sin llamadas.</p>
+          <a class="card-link" href="https://wa.me/0972118755?text=Hola%20Cafe%20La%20Estrella%20Demo%21%20Quiero%20consultar%20por%20sus%20servicios." target="_blank" rel="noopener">Consultar <span>→</span></a>
         </article>
         
-        <article class="card">
-          <div class="card-icon">📍</div>
+        <article class="card reveal">
+          <div class="card-icon-chip">📍</div>
           <h3>Horarios y ubicacion</h3>
           <p>Informacion siempre a mano para el cliente.</p>
+          <a class="card-link" href="https://wa.me/0972118755?text=Hola%20Cafe%20La%20Estrella%20Demo%21%20Quiero%20consultar%20por%20sus%20servicios." target="_blank" rel="noopener">Consultar <span>→</span></a>
         </article>
         
       </div>
     </div>
   </section>
 
-  <section class="section section-alt" id="nosotros">
+  <section class="section section-alt" id="galeria">
     <div class="container">
-      <h2 class="section-title">Sobre nosotros</h2>
-      <p class="about-text">Somos Cafe La Estrella Demo, un equipo dedicado a brindar el mejor servicio de Cafe y restaurante, con 4.7 estrellas y 132 opiniones. Trabajamos todos los dias para que su experiencia sea unica, con atencion cercana y productos de primera calidad.</p>
-      
-      <p class="about-address">📍 Av. Irrazabal 1234, Encarnacion</p>
-      
+      <div class="section-head reveal">
+        <span class="eyebrow">Galeria</span>
+        <h2 class="section-title">Un vistazo a Cafe La Estrella Demo</h2>
+        <p class="section-subtitle">Cada rincón, pensado para vos.</p>
+      </div>
+      <div class="gallery">
+        
+        <figure class="gallery-item reveal tile-1">
+          <div class="gallery-icon">🍲</div>
+          <figcaption>Platos destacados</figcaption>
+        </figure>
+        
+        <figure class="gallery-item reveal tile-2">
+          <div class="gallery-icon">🍷</div>
+          <figcaption>Nuestro ambiente</figcaption>
+        </figure>
+        
+        <figure class="gallery-item reveal tile-3">
+          <div class="gallery-icon">🥗</div>
+          <figcaption>Opciones del dia</figcaption>
+        </figure>
+        
+        <figure class="gallery-item reveal tile-4">
+          <div class="gallery-icon">🎉</div>
+          <figcaption>Eventos y ofertas</figcaption>
+        </figure>
+        
+      </div>
     </div>
   </section>
 
-  <section class="section" id="testimonios">
+  <section class="section" id="nosotros">
     <div class="container">
-      <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+      <div class="section-head reveal">
+        <span class="eyebrow">Nosotros</span>
+        <h2 class="section-title">Mas que un negocio, una experiencia</h2>
+      </div>
+      <p class="about-text reveal">Somos Cafe La Estrella Demo, un equipo dedicado a brindar el mejor servicio de Cafe y restaurante, con 4.7 estrellas y 132 opiniones. Trabajamos todos los dias para que su experiencia sea unica, con atencion cercana y productos de primera calidad.</p>
+      
+      <p class="about-address reveal">📍 Av. Irrazabal 1234, Encarnacion</p>
+      
+      <div class="features">
+        
+        <div class="feature reveal">
+          <div class="feature-icon">📈</div>
+          <h3>Mas clientes</h3>
+          <p>Su negocio visible 24/7 para toda su zona.</p>
+        </div>
+        
+        <div class="feature reveal">
+          <div class="feature-icon">⚡</div>
+          <h3>Pedidos directos</h3>
+          <p>Clientes le escriben por WhatsApp con un toque.</p>
+        </div>
+        
+        <div class="feature reveal">
+          <div class="feature-icon">🤝</div>
+          <h3>Confianza</h3>
+          <p>Web rapida y profesional que convierte visitas en ventas.</p>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="opiniones">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Opiniones</span>
+        <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+      </div>
       <div class="cards cards-testimonials">
         
-        <article class="card testimonial">
+        <article class="card testimonial reveal">
           <div class="stars">★★★★★</div>
-          <p>“Excelente atencion, siempre dispuestos a ayudar.”</p>
-          <div class="author">— Cliente</div>
+          <p class="quote">“Excelente atencion, siempre dispuestos a ayudar.”</p>
+          <div class="author">
+            <span class="author-avatar">C</span>
+            <span>Cliente</span>
+          </div>
         </article>
         
-        <article class="card testimonial">
+        <article class="card testimonial reveal">
           <div class="stars">★★★★★</div>
-          <p>“Muy recomendado, calidad y buen trato.”</p>
-          <div class="author">— Cliente</div>
+          <p class="quote">“Muy recomendado, calidad y buen trato.”</p>
+          <div class="author">
+            <span class="author-avatar">C</span>
+            <span>Cliente</span>
+          </div>
         </article>
         
       </div>
     </div>
   </section>
 
-  <section class="section section-contact" id="contacto">
-    <div class="container">
-      <h2 class="section-title">Contacto</h2>
-      <div class="contact-grid">
-        <div class="contact-card">
-          <div class="contact-icon">💬</div>
-          <h3>WhatsApp</h3>
-          <p>0972118755</p>
-          <a class="btn btn-wa" href="https://wa.me/0972118755?text=Hola%20Cafe%20La%20Estrella%20Demo%21%20Quiero%20consultar%20por%20sus%20servicios." target="_blank" rel="noopener">Escribinos ahora</a>
-        </div>
-        <div class="contact-card">
-          <div class="contact-icon">📍</div>
-          <h3>Direccion</h3>
-          <p>Av. Irrazabal 1234, Encarnacion</p>
-        </div>
-        <div class="contact-card">
-          <div class="contact-icon">🕐</div>
-          <h3>Horarios</h3>
-          <p>Consulte nuestros horarios por WhatsApp</p>
-        </div>
-      </div>
+  <section class="cta-band" id="contacto">
+    <div class="cta-bg" aria-hidden="true">
+      <span class="blob blob-a"></span>
+      <span class="blob blob-b"></span>
+    </div>
+    <div class="container cta-inner reveal">
+      <div class="cta-icon">🍽️</div>
+      <h2>¿Listo para contactarnos?</h2>
+      <p>Escribinos por WhatsApp y te respondemos al instante.</p>
+      <a class="btn btn-wa btn-xl" href="https://wa.me/0972118755?text=Hola%20Cafe%20La%20Estrella%20Demo%21%20Quiero%20consultar%20por%20sus%20servicios." target="_blank" rel="noopener">
+        <span class="wa-glyph"></span> Reservar mesa
+      </a>
+      <p class="cta-phone">También por teléfono: 0972118755</p>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
-  <div class="container">
-    <p>© 2026 Cafe La Estrella Demo. Todos los derechos reservados.</p>
-    <p class="footer-note">Sitio desarrollado por ServiciosWeb Pro</p>
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-logo">🍽️</span>
+      <strong>Cafe La Estrella Demo</strong>
+      <p></p>
+    </div>
+    <div class="footer-links">
+      <a href="#servicios">Servicios</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#opiniones">Opiniones</a>
+    </div>
+    <div class="footer-contact">
+      <p>💬 0972118755</p>
+      <p>📍 Av. Irrazabal 1234, Encarnacion</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© 2026 Cafe La Estrella Demo. Todos los derechos reservados.</p>
+      <p class="footer-note">Sitio demo generado por <strong>ServiciosWeb Pro</strong> — web + automatización para tu negocio</p>
+    </div>
   </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/0972118755?text=Hola%20Cafe%20La%20Estrella%20Demo%21%20Quiero%20consultar%20por%20sus%20servicios." target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+<a class="wa-float" href="https://wa.me/0972118755?text=Hola%20Cafe%20La%20Estrella%20Demo%21%20Quiero%20consultar%20por%20sus%20servicios." target="_blank" rel="noopener" aria-label="WhatsApp">
+  <span class="wa-glyph"></span>
+</a>
 
 <script src="js/main.js"></script>
 </body>
